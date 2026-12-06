@@ -1,6 +1,11 @@
 # Task Tracker CLI
 
-A simple command-line Task Tracker built with Python. The application allows users to create, list, update, and delete tasks while storing task information locally in a JSON file.
+A simple command-line Task Tracker built with Python. This project allows users to create, list, update, and delete tasks while storing task information locally in a JSON file.
+
+## Project Links
+
+- **Roadmap.sh Challenge:** https://roadmap.sh/projects/task-tracker
+- **GitHub Repository:** https://github.com/Inner-55/Task_Tracker
 
 ## Features
 
@@ -39,19 +44,25 @@ Task_Tracker/
 
 ## Getting Started
 
-### 1. Clone the repository
+### Prerequisites
+
+- Python 3.10 or higher.
+
+### Installation
+
+1. Clone the repository:
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Inner-55/Task_Tracker.git
 ```
 
-### 2. Navigate to the project directory
+2. Navigate to the project directory:
 
 ```bash
 cd Task_Tracker
 ```
 
-### 3. Run the application
+3. Run the application:
 
 ```bash
 python main.py
@@ -65,7 +76,7 @@ No external Python packages are required.
 |---|---|
 | `add` | Create a new task. |
 | `list` | Display all tasks. |
-| `list in-progress` | Display active tasks. |
+| `list in-progress` | Display tasks currently in progress. |
 | `list done` | Display completed tasks. |
 | `mark-in-progress` | Mark a task as in-progress. |
 | `mark-done` | Mark a task as completed. |
@@ -75,24 +86,30 @@ No external Python packages are required.
 
 ## Example Usage
 
-```text
-=============================================
-              TASK TRACKER
-=============================================
+### Adding a Task
 
+```text
 task-cli> add
 
 Enter task name: Learn Python
 Enter task description: Practice CRUD operations
 
 Task added successfully (ID: 1)
+```
 
+### Marking a Task as Done
+
+```text
 task-cli> mark-done
 
 Enter task ID: 1
 
 Task updated successfully (ID: 1)
+```
 
+### Listing Completed Tasks
+
+```text
 task-cli> list done
 
 ---------------------------------------------
@@ -105,7 +122,7 @@ Status      : done
 
 ## Task Data Structure
 
-Tasks are stored in `Tasks.json` using the following structure:
+Tasks are stored in `Tasks.json` using the following JSON structure:
 
 ```json
 [
@@ -123,8 +140,8 @@ Tasks are stored in `Tasks.json` using the following structure:
 
 The application supports two task statuses:
 
-- `in_progress` — Task is currently being worked on.
-- `done` — Task has been completed.
+- `in_progress` - Task is currently being worked on.
+- `done` - Task has been completed.
 
 ## Concepts Practiced
 
@@ -133,7 +150,7 @@ This project was developed to practice fundamental Python programming concepts:
 - Functions and modular programming.
 - Lists and dictionaries.
 - Loops and conditional statements.
-- Match-case control flow.
+- Match-case statements.
 - JSON serialization and deserialization.
 - File handling.
 - CRUD operations.
